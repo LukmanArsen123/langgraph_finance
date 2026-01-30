@@ -1,0 +1,32 @@
+[
+  {
+    "title": "SMDV Is A Dividend ETF That Makes Sense (BATS:SMDV)",
+    "ml_sentiment": "neutral",
+    "ml_confidence": 0.97,
+    "qwen_sentiment": "positive"
+  },
+  {
+    "title": "Client Challenge",
+    "ml_sentiment": "neutral",
+    "ml_confidence": 1.0,
+    "qwen_sentiment": "neutral"
+  },
+  {
+    "title": "Client Challenge",
+    "ml_sentiment": "neutral",
+    "ml_confidence": 1.0,
+    "qwen_sentiment": "neutral"
+  },
+  {
+    "title": "Tech stocks surge after NVIDIA beats earnings expectations",
+    "ml_sentiment": "neutral",
+    "ml_confidence": 0.48,
+    "qwen_sentiment": "positive"
+  },
+  {
+    "title": "Oil prices plunge 5% on weak global demand forecasts",
+    "ml_sentiment": "neutral",
+    "ml_confidence": 0.45,
+    "qwen_sentiment": "negative"
+  }
+]
